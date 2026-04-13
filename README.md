@@ -1,6 +1,6 @@
 # Weather Data Piemonte
 
-A dual-database pipeline for collecting and storing weather sensor data from ARPA Piemonte, designed for a thesis project on weather analysis in the Piedmont region.
+A dual-database pipeline for collecting and storing weather sensor data from ARPA Piemonte, the sensor stations have beed selected according to their location
 
 ## Architecture
 
