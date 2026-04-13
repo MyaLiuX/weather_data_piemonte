@@ -1,0 +1,35 @@
+CREATE TABLE stations (
+    station_code    VARCHAR(10) PRIMARY KEY,
+    id_network      VARCHAR(10),
+    name            TEXT,
+    lat             NUMERIC,
+    lng             NUMERIC,
+    station_type    VARCHAR(20),
+    municipality_code VARCHAR(10),
+    municipality    TEXT,
+    province        TEXT,
+    province_code   VARCHAR(5),
+    region          TEXT,
+    quote           NUMERIC,
+    river_name      TEXT,
+    hydrometric_zero   TEXT,
+    threshold_level    TEXT,
+    guard_threshold     TEXT,
+    danger_threshold    TEXT,
+    basin           TEXT,
+    annotation      TEXT,
+    codice_istat_comune VARCHAR(10),
+    progr_punto_com NUMERIC
+);
+
+INSERT INTO stations (station_code, id_network, name, lat, lng, station_type, municipality_code, municipality, province, province_code, region, quote, river_name, hydrometric_zero, threshold_level, guard_threshold, danger_threshold, basin, annotation, codice_istat_comune, progr_punto_com) VALUES
+('102',   'PIE', 'PRALORMO',                 44.8536, 7.9125,  'HPT',     '001203', 'PRALORMO',               'PROVINCIA DI TORINO',  'TO', 'PIEMONTE', 295, '-', '', '', '', '', 'PO',       '', '001203', 900),
+('281',   'PIE', 'VILLANOVA SOLARO',          44.7347, 7.56972, 'HPRTV',   '004246', 'VILLANOVA SOLARO',       'PROVINCIA DI CUNEO',   'CN', 'PIEMONTE', 267, '-', '', '', '', '', 'VARAITA',  '', '004246', 900),
+('317',   'PIE', 'BRA',                       44.701,  7.8519,  'BHNPRTV', '004029', 'BRA',                   'PROVINCIA DI CUNEO',   'CN', 'PIEMONTE', 297, '-', '', '', '', '', 'PO',       '', '004029', 900),
+('318',   'PIE', 'CASTELLINALDO D''ALBA',      44.7703, 8.02694, 'HPT',     '004051', 'CASTELLINALDO D''ALBA',  'PROVINCIA DI CUNEO',   'CN', 'PIEMONTE', 325, '-', '', '', '', '', 'TANARO',   '', '004051', 900),
+('324',   'PIE', 'RODELLO',                   44.6397, 8.05306, 'PT',      '004196', 'RODELLO',                'PROVINCIA DI CUNEO',   'CN', 'PIEMONTE', 415, '-', '', '', '', '', 'TANARO',   '', '004196', 900),
+('332',   'PIE', 'BALDISSERO D''ALBA',        44.7522, 7.92139, 'HPTV',    '004010', 'BALDISSERO D''ALBA',     'PROVINCIA DI CUNEO',   'CN', 'PIEMONTE', 265, '-', '', '', '', '', 'TANARO',   '', '004010', 900),
+('429',   'PIE', 'ALBA TANARO',               44.7053, 8.0275,  'IPRTV',   '004003', 'ALBA',                  'PROVINCIA DI CUNEO',   'CN', 'PIEMONTE', 172, 'TANARO', '157.21', '2.1', '2.9', '4', 'TANARO',   'Idrometro in anomalia, dati non disponibili', '004003', 900),
+('S2583', 'PIE', 'SALUZZO',                   44.6322, 7.47806, 'PT',      '004203', 'SALUZZO',                'PROVINCIA DI CUNEO',   'CN', 'PIEMONTE', 535, '-', '', '', '', '', 'ALTO PO',  '', '004203', 900),
+('S4148', 'PIE', 'MARENE',                    44.6683, 7.73194, 'PT',      '004117', 'MARENE',                 'PROVINCIA DI CUNEO',   'CN', 'PIEMONTE', 310, '-', '', '', '', '', 'PO',       '', '004117', 900),
+('S5605', 'PIE', 'VILLAFRANCA PIEMONTE PO',   44.78,   7.51222, 'I',       '001300', 'VILLAFRANCA PIEMONTE',   'PROVINCIA DI TORINO',  'TO', 'PIEMONTE', 257, 'PO', '245.53', '2.5', '3.3', '4.5', 'PO', '', '001300', 900);
